@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software or dataset, please cite it as below."
+title: "Detection-Theoretic Fairness Monitoring: How Missed Detections and False-Alarm Suppression Erode Autonomous AI Guardrails"
+authors:
+  - family-names: "Taha"
+    given-names: "Mohamed Osama"
+    affiliation: "Faculty of Artificial Intelligence, Delta University for Science and Technology"
+  - family-names: "Salem"
+    given-names: "Nourhan Mohamed"
+    affiliation: "Faculty of Artificial Intelligence, Delta University for Science and Technology"
+  - family-names: "Bakoush"
+    given-names: "Shahd Ahmed"
+    affiliation: "Faculty of Artificial Intelligence, Delta University for Science and Technology"
+  - family-names: "El-Feki"
+    given-names: "Ezz El-Din Karim"
+    affiliation: "Faculty of Artificial Intelligence, Delta University for Science and Technology"
+license: MIT
+year: 2026
